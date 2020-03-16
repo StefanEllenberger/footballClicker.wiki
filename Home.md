@@ -1,2 +1,2 @@
 Welcome to the footballClicker wiki!
- test.,n
+ test.,ngf
